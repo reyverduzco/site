@@ -50,7 +50,6 @@ const content = {
     c_em:            "Email",
     contact_cta:     "SEND A MESSAGE ↗",
 
-    footer_tag:      "Designed with intention.",
     footer_rights:   "All rights reserved.",
 
     nav_about:       "ABOUT",
@@ -110,7 +109,6 @@ const content = {
     c_em:            "Correo",
     contact_cta:     "ENVIAR MENSAJE ↗",
 
-    footer_tag:      "Diseñado con intención.",
     footer_rights:   "Todos los derechos reservados.",
 
     nav_about:       "SOBRE MÍ",
